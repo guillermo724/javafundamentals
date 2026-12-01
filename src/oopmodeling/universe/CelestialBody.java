@@ -15,6 +15,7 @@ public class CelestialBody {
 
 	public CelestialBody(double mass, float radius, String name) {
 		super();
+		
 		this.mass = mass;
 		this.radius = radius;
 		this.name = name;
